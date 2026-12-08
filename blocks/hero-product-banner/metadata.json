@@ -1,0 +1,20 @@
+{
+  "variantName": "hero-product-banner",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Full-width banner whose background image has a navy-to-blue gradient and a product photo on the right; short H1 and subtitle in white on the left, no CTA.",
+  "contentPattern": "Photo background with overlaid title/subtitle at page top; the background image belongs to the hero block, so the section is not colored.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.evergy.com/ways-to-save/discounts-link/thermostats",
+  "structure": [
+    [
+      "Background image (desktop banner)"
+    ],
+    [
+      "H1 title, subtitle paragraph (optional CTA)"
+    ]
+  ],
+  "usage": "Top-of-page product/program banner: full-width background image with a short H1 and subtitle overlaid on the left; optional CTA.",
+  "reuseGuidance": "Use for program or product landing pages whose banner image already contains the product photo and gradient. Row 1: desktop background image, optionally followed by a mobile image in the same cell. Row 2: H1, subtitle paragraph, optional CTA link. Use plain hero for generic photo heroes."
+}

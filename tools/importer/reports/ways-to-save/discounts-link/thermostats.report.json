@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://www.evergy.com/ways-to-save/discounts-link/thermostats",
+  "path": "ways-to-save/discounts-link/thermostats",
+  "timestamp": "2026-12-08T15:23:25.020Z",
+  "title": "Get Started - Smart Thermostat Program",
+  "template": "discounts-link",
+  "blocks": [
+    "hero-product-banner",
+    "table-comparison",
+    "quote-portrait"
+  ],
+  "importScript": "43ddaed0679c"
+}

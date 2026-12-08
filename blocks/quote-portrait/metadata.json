@@ -1,0 +1,20 @@
+{
+  "variantName": "quote-portrait",
+  "baseBlock": "quote",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Testimonial with circular headshot on the left and italic quotation plus bold linked attribution on the right.",
+  "contentPattern": "A customer quotation outside any interactive component is a quote block; its portrait and attribution go in the block. Section keeps light-blue style since the block does not carry the background.",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.evergy.com/ways-to-save/discounts-link/thermostats",
+  "structure": [
+    [
+      "Quotation cell: portrait image (linked) + quotation paragraph"
+    ],
+    [
+      "Attribution cell: linked name/location, e.g. 'Adriana P., Kansas City, MO'"
+    ]
+  ],
+  "usage": "Customer testimonial with a circular portrait beside an italic quotation and a bold (optionally linked) attribution.",
+  "reuseGuidance": "Row 1: portrait image (may be wrapped in a link) followed by the quotation paragraph(s). Row 2: attribution (name, location), optionally linked. Place in a section with style light-blue for the tinted panel. Use base quote for text-only quotes."
+}

@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "discounts-link",
+      "urls": [
+        "https://www.evergy.com/ways-to-save/discounts-link/thermostats"
+      ],
+      "representativeUrl": "https://www.evergy.com/ways-to-save/discounts-link/thermostats",
+      "description": "Discount program detail pages (Ways to Save > Discounts): product hero banner, program details with comparison table, and customer testimonial.",
+      "urlPattern": "/ways-to-save/discounts-link/*",
+      "blocks": [
+        {
+          "name": "hero-product-banner",
+          "instances": [
+            "section.homepage-hero"
+          ]
+        },
+        {
+          "name": "table-comparison",
+          "instances": [
+            "#main-content > div.page-width.col-wrap.content-wrap main table",
+            "main.main table"
+          ]
+        },
+        {
+          "name": "quote-portrait",
+          "instances": [
+            "div.content-panel--blue"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": [
+            "section.homepage-hero",
+            "#main-content > section.homepage-hero.homepage-hero--no-cta"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-product-banner"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Program details",
+          "selector": [
+            "#main-content > div.page-width.col-wrap.content-wrap:nth-of-type(1)"
+          ],
+          "style": null,
+          "blocks": [
+            "table-comparison"
+          ],
+          "defaultContent": [
+            "main.main > div.content-panel.wysiwyg.content-panel--white",
+            "main.main > div.col-wrap.col-wrap--nested"
+          ]
+        },
+        {
+          "id": "section-3",
+          "name": "Testimonial",
+          "selector": [
+            "#main-content > div.page-width.col-wrap.content-wrap:nth-of-type(2)"
+          ],
+          "style": "light-blue",
+          "blocks": [
+            "quote-portrait"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+/* Evergy brand tokens — extracted from https://www.evergy.com/ */
+:root {
+  /* colors */
+  --background-color: #fff;
+  --text-color: #2a2a2a;
+  --link-color: #033452;
+  --link-hover-color: #317cc0;
+  --light-color: #f2f2f2;
+  --dark-color: #595959;
+  --brand-navy: #033452;
+  --brand-blue: #317cc0;
+  --brand-light-blue: #d9edf6;
+  --brand-accent-blue: #2c71af;
+  --brand-alert-red: #c00000;
+  --divider-color: #acb0b9;
+
+  /* fonts */
+  --body-font-family: roboto, roboto-fallback, sans-serif;
+  --heading-font-family: roboto, roboto-fallback, sans-serif;
+
+  /* body sizes */
+  --body-font-size-m: 16px;
+  --body-font-size-s: 14px;
+  --body-font-size-xs: 12px;
+  --body-line-height: 25px;
+
+  /* heading sizes (mobile) */
+  --heading-font-size-xxl: 28px;
+  --heading-font-size-xl: 24px;
+  --heading-font-size-l: 20px;
+  --heading-font-size-m: 18px;
+  --heading-font-size-s: 16px;
+  --heading-font-size-xs: 14px;
+
+  /* layout */
+  --content-max-width: 1064px;
+  --section-spacing: 24px;
+
+  /* nav heights */
+  --nav-height: 138px;
+  --breadcrumbs-height: 34px;
+  --header-height: var(--nav-height);
+}
+
+/* breakpoint-exception: source header switches to desktop layout at 1025px */
+@media (width >= 1025px) {
+  :root {
+    --nav-height: 140px;
+  }
+}
+
+@media (width >= 900px) {
+  :root {
+    --heading-font-size-xxl: 32px;
+    --heading-font-size-xl: 28px;
+    --heading-font-size-l: 22px;
+    --heading-font-size-m: 18px;
+    --heading-font-size-s: 16px;
+    --heading-font-size-xs: 14px;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "variantName": "table-comparison",
+  "baseBlock": "table",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Two-column comparison table in a shadowed card: bold uppercase centered header row, centered cell text, alternating light-grey striped rows.",
+  "contentPattern": "Genuine tabular comparison data (two columns, header row, striped rows).",
+  "options": [],
+  "memberVariantIds": [],
+  "sourceUrl": "https://www.evergy.com/ways-to-save/discounts-link/thermostats",
+  "structure": [
+    [
+      "Header cell: SMART THERMOSTAT",
+      "Header cell: MANUAL THERMOSTAT"
+    ],
+    [
+      "data",
+      "data"
+    ],
+    [
+      "... one row per data row (4)"
+    ]
+  ],
+  "usage": "Two (or more) column side-by-side comparison with a header row and striped, centered data rows.",
+  "reuseGuidance": "Use for genuine tabular comparisons (e.g. product A vs product B). First row = column headers, each following row = one comparison line. Add no-header class to treat the first row as data. Use base table for generic left-aligned data tables."
+}

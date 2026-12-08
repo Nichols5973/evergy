@@ -1,0 +1,61 @@
+/* source leaves 24px between the table card and the following heading */
+.table-comparison {
+  margin-bottom: 24px;
+}
+
+/* shadowed card; shadow sits on the scroll wrapper so overflow-x does not clip it */
+.table-comparison .table-comparison-scroll {
+  width: 100%;
+  overflow-x: auto;
+  box-shadow: rgb(114 128 138) 0 1.6667px 8.3333px 0;
+}
+
+.table-comparison table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-size: 16px;
+  line-height: 25px;
+  color: var(--text-color);
+}
+
+.table-comparison table tr {
+  border-bottom: 2px solid #e7e8eb;
+}
+
+.table-comparison table th,
+.table-comparison table td {
+  width: 50%;
+  padding: 12px;
+  font-size: 16px;
+  line-height: 25px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* source header cells nest a 12px-padded div inside the 12px-padded th */
+.table-comparison table th {
+  padding: 24px;
+  font-weight: 700;
+  color: #000;
+}
+
+.table-comparison table th p,
+.table-comparison table td p {
+  margin: 0;
+}
+
+/* striped body rows (first data row striped, matching the source) */
+.table-comparison table tbody tr:nth-child(odd) {
+  background-color: #e7e8eb;
+}
+
+.table-comparison.no-header table tbody tr:nth-child(odd) {
+  background-color: transparent;
+}
+
+.table-comparison.no-header table tbody tr:nth-child(even) {
+  background-color: #e7e8eb;
+}

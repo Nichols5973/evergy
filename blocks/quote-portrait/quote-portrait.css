@@ -1,0 +1,70 @@
+/* source: 100x100 portrait floated left, quotation + attribution flow inline beside/under it */
+.quote-portrait .quote-portrait-figure {
+  display: flow-root;
+  margin: 0;
+
+  /* source: 24px collapsed paragraph margin above the portrait */
+  padding: 24px 0 0;
+
+  /* source: 13px italic text, 25px line-height inside a 16px paragraph,
+     which renders a 26px line pitch */
+  font-size: 13px;
+  font-style: italic;
+  line-height: 26px;
+  text-align: left;
+}
+
+.quote-portrait .quote-portrait-image {
+  float: left;
+  width: 100px;
+  height: 100px;
+  margin: 0 10px 0 0;
+}
+
+.quote-portrait .quote-portrait-image a,
+.quote-portrait .quote-portrait-image picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.quote-portrait .quote-portrait-image img {
+  display: block;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.quote-portrait .quote-portrait-body,
+.quote-portrait .quote-portrait-text {
+  display: block;
+  margin: 0;
+}
+
+/* source: two spacer paragraphs (2 x 25px line + 2 x 24px margin) below the text */
+.quote-portrait .quote-portrait-text {
+  padding-bottom: 98px;
+}
+
+.quote-portrait .quote-portrait-quotation,
+.quote-portrait .quote-portrait-quotation p,
+.quote-portrait .quote-portrait-attribution,
+.quote-portrait .quote-portrait-attribution p {
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.quote-portrait .quote-portrait-attribution {
+  font-weight: 700;
+}
+
+/* the source separates quote and attribution with a single space */
+.quote-portrait .quote-portrait-attribution::before {
+  content: " ";
+  white-space: pre;
+}
+
+.quote-portrait .quote-portrait-attribution a:any-link {
+  font-weight: 700;
+}
